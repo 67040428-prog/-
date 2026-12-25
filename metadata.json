@@ -1,0 +1,6 @@
+{
+  "name": "English Adventure World",
+  "description": "เกมผจญภัยเรียนรู้ภาษาอังกฤษสไตล์การ์ตูนแฟนตาซี พร้อมแผนที่ 7 โลกคำศัพท์ แบบทดสอบวัดระดับ มินิเกม 4 รูปแบบ และระบบรางวัล",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
